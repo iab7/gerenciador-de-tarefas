@@ -1,0 +1,21 @@
+{
+  "name": "gerenciador-de-tarefas",
+  "version": "1.0.0",
+  "description": "Sistema de gerenciamento de tarefas para controle de atividades de uma startup de logistica ficticia",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iab7/gerenciador-de-tarefas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/iab7/gerenciador-de-tarefas/issues"
+  },
+  "homepage": "https://github.com/iab7/gerenciador-de-tarefas#readme"
+}
